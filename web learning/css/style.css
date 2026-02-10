@@ -1,0 +1,715 @@
+*{
+   padding: 0;
+   margin: 0;
+   box-sizing: border-box;
+}
+.header{
+   overflow: auto;
+   background-color: rgba(9, 70, 103, 0.463);
+   width: 100vw;
+   height: 60px;
+   margin: auto;
+   position: relative;
+   position: fixed;
+   padding-left: 70px;
+   top: 0px;
+   z-index: 2;
+}
+.logo{
+   float: left;
+   font-size: 30px;
+   position: absolute;
+   left: 20px;
+   color:white;
+}
+.header  .logo{ line-height: 60px;}
+.searchbar{
+   background-color: gray;
+   border-radius: 15px;
+   width: 260px;
+   height: 30px;
+   display: inline;
+   float: left;
+   margin-top: 15px;
+   margin-left: 10px;
+   position: relative;
+} 
+[type="text"]{background-color: gray; width: 100%; border: none; height: 100%; border-radius: 15px; position: absolute;left: 0; }
+.search{color: white;
+   font-size: 20px;
+   margin-left: 20px;
+   position: absolute;
+   z-index: 90;
+}
+.searchbar .search{line-height: 30px;}
+ul{
+   list-style: none;
+   margin-left: 400px;
+   float: left;
+   margin-top: 9px;
+}
+ul  li{display: inline-block;
+      margin: 10px; 
+   color: aliceblue;
+text-decoration: none;}
+li a { position: relative;}
+a{color: aliceblue;
+text-decoration: none;
+text-transform: uppercase;
+}
+li  a::after{
+   content: "";
+   position: absolute;
+   width: 0;
+   height: 2px;
+   bottom: -7px;
+   left: 0;
+   background-color: rgb(26, 125, 217);
+}
+li a:hover::after{width: 100%; 
+transition: 1s;}
+.blog_list{
+   background-color: rgb(3, 33, 61);
+   position: absolute;
+   z-index: 9999;
+   border-radius: 15px;
+   border: 0.5 solid black;
+   width: 150px;
+   height: 130px;
+   margin-top: 13px;
+   position: fixed;
+   visibility: hidden;
+}
+.blog_list .p_list{
+   padding-left: 10px;
+   text-transform: capitalize;
+   font-size: 17px;
+   padding-top: 1px;
+   margin: 20px 5px;
+   position: absolute;
+}
+.pl2{top: 25%;}
+.pl3{top:50%;}
+.blog:hover .blog_list{ visibility: visible;}
+.agency{
+   background: white url(../images/eagle.jpg) no-repeat ;
+   background-size: cover;
+   height: 100vh;
+   position: relative; 
+   height: 100vh;
+   width: 100%;
+}
+.agency_item{
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%,-50%);
+   text-align: center;
+}
+.we_agency{
+   color: white;
+   text-transform: uppercase;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-size: 60px;
+}
+.p_agency{
+   color: #fff;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   margin: 10px 0px;
+}
+.btn{
+   border-radius: 15px;
+   width: 130px; height: 50px;
+   text-transform:capitalize ;
+   text-align: center;
+   cursor: pointer;
+}
+.btn:hover{opacity: 0.5;}
+.learn{
+   color: black; background-color: #fff;
+}
+.start{color: #fff;
+            background-color: rgb(26, 125, 217);}
+.welcome{
+   width: 100%;
+   height: 100vh;
+   background-color: gainsboro;
+   padding:50px 10% ;
+   overflow: auto;
+   text-align: center;
+}
+.hwelcome{
+   text-align: center;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-size: 50px;
+}
+.welcome_dash{
+   margin: auto;
+   width: 100px;
+   background-color: rgb(26, 125, 217);
+   height: 5px;
+   margin-top: 5px;
+}
+.welcome_item{
+   float: left;
+   width: 30%;
+   height: 210px;
+   border: 1px solid black;
+   margin: 100px 0px;
+   border-radius: 15px;
+   padding: 2%;
+   position: relative;
+}
+.w2{margin: 100px 60px;}
+.w_icone{font-size: 40px; opacity: 0.7;}
+.welcome_head{
+   text-transform: capitalize;
+   font-size: 25px;
+   margin: 10px 0px;
+}
+.welcome_para{
+   margin: 10px 0px; 
+   font-size: large;
+   color: rgb(0, 0, 0); opacity: 0,7;
+}
+.welcomr_link{color: rgb(0, 0, 0); margin-top: 20px; opacity: 0.7;}
+.welcome_item::after{
+   position: absolute; content: "";
+   width: 0; height: 0; top: 0 ; left: 0; background-color: rgb(34, 34, 34);opacity: 1; border-radius: 15px;
+}
+.welcome_item:hover::after{
+   width: 100%; height: 100%; opacity: 0.5; transition: 1s;
+}
+.welcome_item:hover   .w_icone{opacity: 1;}
+.welcome_item:hover  .welcome_head{color: rgb(86, 85, 85);}
+.welcome_item:hover  .welcome_para{opacity: 1;}
+.welcome_item:hover   .welcomr_link{opacity: 1;} 
+.feature{
+   width: 100%;
+   height: 100vh;
+   padding:50px 10% ;
+   overflow: auto;
+   text-align: center;
+   background-color:ghostwhite;
+} 
+.fwork{
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-size: 50px;
+}
+.feature_dash{
+   margin: auto;
+   width: 100px;
+   background-color: rgb(26, 125, 217);
+   height: 5px;
+   margin-top: 5px;
+}
+.feature_item{
+   float: left;
+   width: 30%;
+   height: 200px;
+   border: 1px solid black;
+   margin: 20px 0px;
+   padding: 2%;
+}
+.f1{
+   background: white url(../images/wolf\ perfume.jpg) no-repeat ;
+   background-size: cover;
+}
+.f2{
+   background: white url(../images/juagar\ perfume.jpg) no-repeat ;
+   background-size: cover;
+   margin: 20px 60px;
+}
+.f3{
+   background: white url(../images/tiger\ perfume.jpg) no-repeat ;
+   background-size: cover;
+}
+.f4{
+   background: white url(../images/snake\ perfume.jpg) no-repeat ;
+   background-size: cover;
+}
+.f5{
+   background: white url(../images/owl\ perfume.jpg) no-repeat ;
+   background-size: cover;
+   margin: 20px 60px;
+}
+.f6{
+   background: white url(../images/eagle.jpg) no-repeat ;
+   background-size: cover;
+}
+.category{
+   text-transform: capitalize;
+   font-size: 35px;
+   margin: 10px 0px; 
+   color: #fff;
+   text-transform: uppercase;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.flo{
+    margin: 10px 0px; 
+   font-size: large;
+   color: #fff;
+}
+.bnn{
+   width: 50px;
+   height: 50px; 
+   border-radius: 15px;
+   cursor: pointer;
+}
+.fi{ font-size: large;}
+.hide {display: none;}
+.feature_item:hover  .hide{display: block;}
+.feature_item:hover {opacity: 0.6;}
+.offer{
+    width: 100%;
+   height: 100vh;
+   background-color: gainsboro;
+   padding:50px 10% ;
+   overflow: auto;
+   text-align: center;
+}
+.offer_head{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-size: 50px;
+}
+.offer_dash{
+   margin: auto;
+   width: 100px;
+   background-color: rgb(26, 125, 217);
+   height: 5px;
+   margin-top: 5px;
+}
+.offer_item{
+   float: left;
+   width: 30%;
+   height: 200px;
+   border: 1px solid black;
+   margin: 20px 0px;
+   padding: 2% ; 
+   border-radius: 15px;
+   position: relative;
+}
+.oc{
+   margin-left: 60px;
+   margin-right: 60px;
+}
+.io{
+   position: absolute;
+   font-size: 30px;
+   left: 3%;
+   opacity: 0.5;
+}
+.offer_item_head{
+   margin-left: 30px;
+   width: 75%;
+   text-align: left;
+}
+.offer_item_paragraph{
+   margin-left: 30px;
+   width: 70%;
+   text-align: left;
+   opacity: 0.5;
+}
+.offer_item::after{
+   position: absolute; content: "";
+   width: 0; height: 0; top: 0 ; left: 0; background-color: rgb(34, 34, 34);opacity: 1; border-radius: 15px;
+}
+.offer_item:hover::after{
+   width: 100%; height: 100%; opacity: 0.5; transition: 1s;
+}
+.offer_item:hover .io{opacity: 1;}
+.offer_item:hover .offer_item_head{color: rgb(59, 59, 59);}
+.offer_item:hover .offer_item_paragraph {opacity: 1;}
+.choose{
+    width: 100%;
+   height: 100vh;
+   background-color: rgb(181, 163, 237);
+   padding:50px 10% ;
+   overflow: auto;
+}
+.choose_container1{
+   float: left;
+   width: 45%;
+   padding-top:4% ;
+}
+.choose_container2{
+   float: left;
+   margin-left: auto;
+   width: 45%;
+}
+.choose_img{
+   width: 80%;
+   height: 450px;
+   margin-left: 250px;
+}
+.choose_head{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-size: 50px;
+   text-transform: capitalize;
+}
+.choose_dash{
+   width: 100px;
+   background-color: rgb(26, 125, 217);
+   height: 5px;
+   margin-top: 5px;
+}
+.choose_paragraph{
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   text-transform: capitalize;
+   margin: 40px 0px;
+   opacity: 0.7;
+}
+.listOfChoose{
+   margin: 40px 0px;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   opacity: 0.7;
+} 
+.choos_list{
+   list-style: none;
+}
+.choos_list li{display: inline-block;}
+.list_choose1{
+   width: 20px;
+   height: 20px;
+   border-radius: 100%;
+   background-color: rgb(26, 125, 217);
+   opacity: 0.5;
+}
+.list_choose1:hover{opacity: 1;}
+.picture1{
+   margin: 400px 0px;
+   background-image: url(../images/juagar\ perfume.jpg);
+   height: 400px;width: 100%;
+   background-attachment: fixed;
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+   overflow: auto;
+   text-align: center;
+   padding: 4%;
+   position: relative;
+}
+.picture1_item{
+   float: left;
+   width: 20%;
+   height: 200px;
+   margin: 90px 20px;
+   padding: 2% ; 
+   border-radius: 15px;
+}
+.pi{
+   font-size: 45px;
+   color: grey;
+}
+.pic1_num{
+   color: #fff;
+   font-size: x-large;
+   margin-top: 10px ;
+}
+.pic1_word{
+   color: #fff;
+   font-size: x-large;
+}
+.pic1_overlay{
+   position: absolute;
+   top: 0; left: 0;
+   width: 100%;
+   height: 100%;
+   background-color: rgba(0, 0, 0, 0.6);
+}
+
+.price{
+   width: 100%;
+   height: 100vh;
+   background-color: gainsboro;
+   padding:50px 10% ;
+   overflow: auto;
+   text-align: center;
+}
+.price_head{
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-size: 50px;
+}
+.price_dash{
+    margin: auto;
+   width: 100px;
+   background-color: rgb(26, 125, 217);
+   height: 5px;
+   margin-top: 5px;
+}
+.price_item{
+    float: left;
+   width: 30%;
+   height: 400px;
+   border: 1px solid black;
+   margin: 100px 20px;
+   border-radius: 15px;
+   padding: 2%;
+   position: relative;
+}
+.pr_head{
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   text-transform: uppercase;
+   font-size: large;
+   margin-bottom: 20px;
+}
+.price_circle{
+   border-radius: 100%;
+   border: 2px solid rgba(26, 125, 217,0.6);
+   margin: 10px 0px;
+   width: 100px;
+   height: 100px;
+   margin: auto;
+   padding: 20px 0px; 
+}
+.much{
+   font-size: xx-large;
+   font-weight:900;
+}
+.many{
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-size: medium;
+}
+.pra{
+   text-transform: capitalize;
+   margin: 20px 0px;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-size: large;
+   opacity: 0.7;
+}
+.rice{
+   width: 200px;
+   height: 30px;
+   margin-top: 20px;
+   border: 1px solid rgb(26, 125, 217);
+   color: rgb(0, 0, 0);
+   border-radius: 15px;
+   cursor: pointer;
+}
+.price_item:hover .price_circle{
+   border: 2px solid rgb(26, 125, 217);
+}
+.price_item:hover .pr_head{
+   color: rgb(0, 132, 255);
+}
+.price_item::after{ width: 100%; height: 0;top:0 ;left:0;background-color: rgb(26, 125, 217); opacity:1;
+     position: absolute; content: ""; border-radius: 15px;
+}
+.price_item:hover::after{ width: 100%; height: 100%; opacity: 0.3; transition: 1s;}
+.picture2{
+   margin: 300px 0px;
+   background-image: url(../images/perfume\ background.jpg);
+   height: 400px;width: 100%;
+   background-attachment: fixed;
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+   overflow: auto;
+   text-align: center;
+   padding: 4%;
+   position: relative;
+}
+.pic2_overlay{
+   position: absolute;
+   top: 0; left: 0;
+   width: 100%;
+   height: 100%;
+   background-color: rgba(0, 0, 0, 0.6);
+}
+.pic2_item{
+   float: left;
+   width: 40%;
+   height: 200px;
+   margin: 90px 70px;
+   padding: 2% ; 
+   border-radius: 15px;
+}
+.pic22{
+   width: 90px;
+   height: 90px;
+   border-radius: 100%;  
+}
+.pic2_h{
+   display: inline-block;
+   margin-left: 10px;
+}
+.nameofpic2{
+   color: ghostwhite;
+   font-size: xx-large;
+}
+.jopofpic2{
+   color: rgb(215, 215, 215);
+   text-align: left;
+   margin: 10px 0px;
+}
+.praofpic2{
+   color: antiquewhite;
+   text-align: left;
+   margin-left: 140px;
+   text-transform: capitalize;
+   line-height: 30px;
+   width: 400px;
+}
+.team{
+   width: 100%;
+   height: 100vh;
+   background-color: gainsboro;
+   padding:50px 10% ;
+   overflow: auto;
+   text-align: center;
+}
+.team_head{
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-size: 50px;
+}
+.team_dash{
+   margin: auto;
+   width: 100px;
+   background-color: rgb(26, 125, 217);
+   height: 5px;
+   margin-top: 5px;
+}
+.team_item{
+     float: left;
+   width: 30%;
+   height: 320px;
+   border: 1px solid black;
+   margin: 100px 20px;
+   border-radius: 15px;
+   padding: 2%;
+   position: relative;
+}
+.team_img{
+   width: 85%;
+   margin: auto;
+   position: relative;
+}
+.team_img img{width: 100%;}
+.team_overlay{
+   position: absolute;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   background-color: rgba(0, 0, 0, 0.7);
+   visibility: hidden;
+   opacity: 0;
+   transition: 0.25s;
+}
+.team_item:hover .team_overlay{
+   visibility: visible; opacity: 1;
+}
+.team_overlay  a{
+   display: block;
+   width: 40px; height: 40px;
+   background-color: grey;
+   color: #fff;
+   font-size: 20px;
+   margin-left: auto;
+}
+.team_overlay a i{line-height: 40px;}
+.name1{
+   text-transform: capitalize;
+   margin: 10px  0px;
+}
+.team_pra{
+   text-transform: capitalize;
+   color: #686868;
+}
+.team_item:hover .name1{color: #fff;}
+.team_item:hover .team_pra{color: grey;}
+.team_item::after{
+   position: absolute; content: ""; border-radius: 15px;
+   width: 100%; height: 0;top:0 ;left:0;background-color: rgb(26, 125, 217); opacity:1;
+}
+.team_item:hover::after{
+   width: 100%;
+   height: 100%;
+   opacity: 0.3;
+   transition: 1s;
+}
+.news{
+   width: 100%;
+   height: 100vh;
+   background-color: ghostwhite;
+   padding:50px 10% ;
+   overflow: auto;
+   text-align: center;
+}
+.news_header{
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-size: 50px;
+}
+.new_dash{
+   margin: auto;
+   width: 100px;
+   background-color: rgb(26, 125, 217);
+   height: 5px;
+   margin-top: 5px;
+}
+.news_item{
+    float: left;
+   width: 30%;
+   height: 450px;
+   border: 1px solid black;
+   margin: 100px 20px;
+   border-radius: 15px;
+   padding: 2%;
+   position: relative;
+}
+.new_img{border-radius: 10px; margin-bottom: 10px;}
+.new_inf{
+   padding: 2%;
+}
+.inf_head{
+   margin: 10px 0px;
+}
+.read_new{
+   color: rgb(26, 125, 217);
+   font-size: larger;
+}
+.newpra{margin-bottom: 20px;opacity: 0.8;}
+.new_span{margin-right: 10px;
+margin-left: 5px;}
+.new_inf  i{color: rgb(26, 125, 217);}
+.news_item:hover .inf_head{color: rgb(47, 44, 44); }
+.news_item:hover .newpra{color: rgb(0, 132, 255);}
+.news_item::after{
+   position: absolute; content: ""; border-radius: 15px;
+   width: 100%; height: 0;top:0 ;left:0;background-color: rgb(26, 125, 217); opacity:1;
+}
+.news_item:hover::after{
+   width: 100%;
+   height: 100%;
+   opacity: 0.3;
+   transition: 1s;
+}
+.last{
+    width: 100%;
+   height: 50vh;
+   background-color: gainsboro;
+   padding-top:50px ; padding-left:10% ; padding-right: 10%;
+   overflow: auto;
+   text-align: center;
+}
+.last_img{
+   border-radius: 15px;
+   display: block;
+   margin: auto;
+}
+.lastlinks{
+   width: 50px;height: 50px;border-radius: 100%;
+   background-color: rgb(26, 125, 217);
+   display: inline-block;
+   margin: 20px 2px;
+}
+.lastlinks  i{
+   line-height: 50px;
+   font-size: xx-large;
+   opacity: 0.5;
+}
+.lastlinks:hover i{opacity: 1; transition: 0.5s;}
+.last_pra{
+   opacity: 0.7;
+   font-size: medium;
+}
